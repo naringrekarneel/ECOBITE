@@ -29,7 +29,7 @@ export const WasteLogging: React.FC<{ onClose?: () => void }> = ({ onClose }) =>
       });
 
       const remaining = Math.max(0, selectedItem.quantity - Number(quantity));
-      updatePantryItem(selectedItem.id, remaining);
+      updatePantryItem(selectedItem.id, { quantity: remaining });
 
       setIsSaved(true);
       setTimeout(() => {

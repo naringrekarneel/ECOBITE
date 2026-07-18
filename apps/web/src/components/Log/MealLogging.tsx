@@ -35,7 +35,7 @@ export const MealLogging: React.FC<{ onClose?: () => void }> = ({ onClose }) => 
 
       // Attempt to deduct from pantry
       const remaining = Math.max(0, selectedFood.quantity - Number(quantity));
-      updatePantryItem(selectedFood.id, remaining);
+      updatePantryItem(selectedFood.id, { quantity: remaining });
 
       setIsSaved(true);
       setTimeout(() => {
